@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "try-on-1",
+      "description": "Woman's face for virtual makeup try-on",
+      "imageUrl": "https://images.unsplash.com/photo-1636153279424-cb5d1e00f5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3J0cmFpdCUyMHdvbWFufGVufDB8fHx8MTc2NTc2MDM3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait woman"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Default user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1640960543409-dbe56ccc30e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9maWxlJTIwYXZhdGFyfGVufDB8fHx8MTc2NTcwNjE0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "look-1",
+      "description": "Saved makeup look with bold lipstick",
+      "imageUrl": "https://images.unsplash.com/photo-1683541629272-64013170c4ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYWtldXAlMjBmYXNoaW9ufGVufDB8fHx8MTc2NTc5Nzg3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup fashion"
+    },
+    {
+      "id": "look-2",
+      "description": "Saved makeup look with smokey eyes",
+      "imageUrl": "https://images.unsplash.com/photo-1621821732771-8c95d4dec80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21va2V5JTIwZXllc3xlbnwwfHx8fDE3NjU3OTc4NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smokey eyes"
+    },
+    {
+      "id": "look-3",
+      "description": "Saved makeup look with natural style",
+      "imageUrl": "https://images.unsplash.com/photo-1584013544071-caee786e105b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuYXR1cmFsJTIwbWFrZXVwfGVufDB8fHx8MTc2NTc5Nzg3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "natural makeup"
+    },
+    {
+      "id": "look-4",
+      "description": "Saved makeup look with glowing blush",
+      "imageUrl": "https://images.unsplash.com/photo-1619086303291-0ef7699e4b31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFzaGlvbiUyMG1vZGVsfGVufDB8fHx8MTc2NTczNjUwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "look-5",
+      "description": "Saved makeup look with colorful eyeshadow",
+      "imageUrl": "https://images.unsplash.com/photo-1676918324361-8b63ebb7100e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxleWVzaGFkb3clMjBjb2xvcmZ1bHxlbnwwfHx8fDE3NjU3OTc4NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeshadow colorful"
+    },
+    {
+      "id": "look-6",
+      "description": "Saved makeup look with elegant style",
+      "imageUrl": "https://images.unsplash.com/photo-1571513800374-df1bbe650e56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwd29tYW58ZW58MHx8fHwxNzY1NzY4NzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant woman"
+    }
+  ]
 }
